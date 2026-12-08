@@ -70,7 +70,7 @@ concurrency:
 jobs:
   snapshots:
     name: Playwright snapshots
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     # Gate on Vercel preview success. Manual dispatch skips the gate.
     if: >-
       github.event_name == 'workflow_dispatch' ||
