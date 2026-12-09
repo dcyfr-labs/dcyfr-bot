@@ -50,6 +50,7 @@
     "cookie": "^0.7.0",
     "path-to-regexp": "^6.3.0",
     "postcss": "$postcss",
-    "zod": "^4.6.7"
+    "zod": "^4.6.7",
+    "glob@^13": "^14.0.6"
   }
 }
