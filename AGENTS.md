@@ -6,11 +6,11 @@ Bot marketplace and agent directory for the DCYFR ecosystem: an agent directory,
 
 ## Stack
 
-- Next.js `16.4.1` (pinned) with React `^19.0.0`, TypeScript `^5`
+- Next.js `16.4.1` (pinned) with React `^19.0.0`, TypeScript `^6`
 - Tailwind CSS `^4.3.3` through `@tailwindcss/postcss`; there is no Tailwind config file
 - shadcn (`new-york` style) with the `@dcyfr-labs` registry (`https://registry.dcyfr.ai/r/{name}.json`, see `components.json`)
 - `@anthropic-ai/sdk` for `/api/chat`; `@sentry/nextjs` `^10.70.0`, `@vercel/analytics`, `@vercel/speed-insights`, `next-themes`
-- Playwright `^1.59.1`; ESLint `^9` flat config (`eslint.config.mjs`)
+- Playwright `^1.59.1`; ESLint `^10` flat config (`eslint.config.mjs`)
 
 ## Directory map
 
@@ -65,7 +65,7 @@ Resolve secrets through 1Password for local runs, as the README describes.
 
 ## CI
 
-- `ci.yml`: `typecheck`, `lint` and `build` matrix on Node 20.
+- `ci.yml`: `typecheck`, `lint` and `build` matrix on Node 24.
 - `design-tokens.yml`: palette and primitive-color guards, identity-clobber and theme-wiring checks.
 - `visual-regression.yml`: runs on Vercel preview `deployment_status` or dispatch (`base_url`, `update_baselines`); contrast spec, then snapshots (Node 22).
 - `codeql.yml`, `semgrep.yml`: weekly (Monday 09:00 UTC), PRs and pushes to `main`; Semgrep needs `SEMGREP_APP_TOKEN`. The Dependabot auto-merge workflows handle dependency PRs.
