@@ -41,12 +41,6 @@ updates:
     # update-types, not a versions list: a versions list would also stop
     # security updates.
     ignore:
-      # Planned as one production upgrade. Remove each name in the PR that
-      # lands its major.
-      - dependency-name: "@anthropic-ai/sdk"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@vercel/oidc"
-        update-types: ["version-update:semver-major"]
       # TypeScript 7 stays held until the TypeScript ESLint tooling supports it.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
