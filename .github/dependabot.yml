@@ -43,12 +43,6 @@ updates:
     ignore:
       # Planned as one production upgrade. Remove each name in the PR that
       # lands its major.
-      - dependency-name: "@sentry/nextjs"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@vercel/analytics"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@vercel/speed-insights"
-        update-types: ["version-update:semver-major"]
       - dependency-name: "@anthropic-ai/sdk"
         update-types: ["version-update:semver-major"]
       - dependency-name: "@vercel/oidc"

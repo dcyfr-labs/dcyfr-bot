@@ -9,7 +9,7 @@ Bot marketplace and agent directory for the DCYFR ecosystem: an agent directory,
 - Next.js `16.4.1` (pinned) with React `^19.0.0`, TypeScript `^6`
 - Tailwind CSS `^4.3.3` through `@tailwindcss/postcss`; there is no Tailwind config file
 - shadcn (`new-york` style) with the `@dcyfr-labs` registry (`https://registry.dcyfr.ai/r/{name}.json`, see `components.json`)
-- `@anthropic-ai/sdk` for `/api/chat`; `@sentry/nextjs` `^10.70.0`, `@vercel/analytics`, `@vercel/speed-insights`, `next-themes`
+- `@anthropic-ai/sdk` for `/api/chat`; `@sentry/nextjs` `^11`, `@vercel/analytics`, `@vercel/speed-insights`, `next-themes`
 - Playwright `^1.59.1`; ESLint `^10` flat config (`eslint.config.mjs`)
 
 ## Directory map
